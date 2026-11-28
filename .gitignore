@@ -47,3 +47,5 @@ android-shell/**/build/
 *.jks
 *.p12
 *.pfx
+.prisma-composer/
+.alchemy/
